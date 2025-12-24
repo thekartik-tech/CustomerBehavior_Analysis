@@ -54,38 +54,40 @@ The project combines Python analytics, PostgreSQL, and an interactive Power BI d
 ---
 🔍 Key Insights
 
-Female customers generate slightly higher revenue than male customers
+- Female customers generate slightly higher revenue than male customers
 
-Express shipping users spend about 12% more per order
+- Express shipping users spend about 12% more per order
 
-Subscribers contribute 45% of total revenue and show 78% loyalty
+- Subscribers contribute 45% of total revenue and show 78% loyalty
 
-15% Loyal customers generate a large portion of revenue
+- 15% Loyal customers generate a large portion of revenue
 
-Blouse and Dress have the highest customer ratings
+- Blouse and Dress have the highest customer ratings
 
+---
 🧠 Technologies Used
 
-Python (Pandas, NumPy)
+- Python (Pandas, NumPy)
 
-PostgreSQL
+- PostgreSQL
 
-Power BI
+- Power BI
 
-Data Cleaning & Feature Engineering
+- Data Cleaning & Feature Engineering
 
-Customer Segmentation
+- Customer Segmentation
 
-Business Analytics
+- Business Analytics
 
+---
 🎯 Business Value
 
-This project helps businesses:
+- This project helps businesses:
 
-Identify high-value customers
+- Identify high-value customers
 
-Optimize discount and subscription strategies
+- Optimize discount and subscription strategies
 
-Improve retention through loyalty analysis
+- Improve retention through loyalty analysis
 
-Increase revenue using shipping and product insights
+- Increase revenue using shipping and product insights
