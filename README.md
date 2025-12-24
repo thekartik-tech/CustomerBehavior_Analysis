@@ -35,7 +35,7 @@ The project combines Python analytics, PostgreSQL, and an interactive Power BI d
 ---
 📈 Power BI Dashboard
 
-- The project includes a fully interactive Power BI dashboard (customer_behavior_dashboard.pbix) that visualizes:
+The project includes a fully interactive Power BI dashboard (customer_behavior_dashboard.pbix) that visualizes:
 
 - Revenue by Gender
 
@@ -82,7 +82,7 @@ The project combines Python analytics, PostgreSQL, and an interactive Power BI d
 ---
 🎯 Business Value
 
-- This project helps businesses:
+This project helps businesses:
 
 - Identify high-value customers
 
