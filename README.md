@@ -1,113 +1,91 @@
 🛒 Customer Shopping Behavior Analysis
 ---
-Data-driven insights from 3,900+ e-commerce transactions to improve revenue, loyalty, and marketing strategy
+Data-driven insights from 3,900+ e-commerce transactions using Python, SQL, and Power BI
 
+---
 📌 Project Overview
 
-This project analyzes customer purchase behavior using a real-world retail dataset containing 3,900 transactions. The goal is to uncover patterns in spending, loyalty, discounts, shipping preferences, and subscriptions to help businesses improve revenue and customer retention.
+This project analyzes customer shopping patterns from a real-world e-commerce dataset containing 3,900 purchases. The goal is to understand how customer demographics, discounts, subscriptions, shipping choices, and product ratings affect revenue and loyalty.
 
-The project applies data analytics, feature engineering, and customer segmentation techniques to transform raw transaction data into actionable business insights.
+The project combines Python analytics, PostgreSQL, and an interactive Power BI dashboard to convert raw data into actionable business insights.
 
 ---
 📊 Dataset Summary
-Feature	Value
-Total Transactions	3,900
-Total Columns	18
-Missing Values	37 (Review Rating column)
-Data Type	Customer demographics, purchases, and behavior
+- Feature	Value
+- Total Transactions	3,900
+- Total Columns	18
+- Missing Values	37 (Review Rating)
+- Data Types	Customer, product, and purchase attributes
+
+---
 ⚙️ Data Processing Pipeline
 
-The dataset was processed using the following steps:
+- Data imported using Pandas
 
-Data Loading – Imported using Pandas
+- Exploratory data analysis and cleaning
 
-Initial Exploration – Structure, data types, and statistics
+- Missing review ratings imputed using median
 
-Missing Value Handling – Review ratings filled using median
+- Feature engineering (age groups, purchase frequency)
 
-Feature Engineering – Created age groups and purchase frequency
+- Data stored and queried in PostgreSQL
 
-Database Integration – Stored and queried data using PostgreSQL
+- Final dataset connected to Power BI for visualization
 
-🔍 Key Analysis Performed
-1️⃣ Revenue Analysis
+---
+📈 Power BI Dashboard
 
-Female customers generate slightly more revenue than male customers
+- The project includes a fully interactive Power BI dashboard (customer_behavior_dashboard.pbix) that visualizes:
 
-Express shipping users spend 12% more per order
+- Revenue by Gender
 
-2️⃣ Customer Segmentation
+- Customer Segmentation (New, Returning, Loyal)
 
-Customers were grouped into:
+- Subscription vs Non-Subscription Revenue
 
-New (50%)
+- Express vs Standard Shipping Spend
 
-Returning (35%)
+- High-Value Discount Users
 
-Loyal (15%) – Highest revenue contributors
+- Top-Rated Products
 
-3️⃣ Discount Behavior
+- The dashboard allows filtering and drill-down to explore how different customer groups drive revenue and loyalty.
 
-Identified high-value customers who use discounts — premium shoppers who maximize value while spending above average.
+---
+🔍 Key Insights
 
-4️⃣ Subscription Impact
+Female customers generate slightly higher revenue than male customers
 
-Subscribers show:
+Express shipping users spend about 12% more per order
 
-68% higher spending
+Subscribers contribute 45% of total revenue and show 78% loyalty
 
-45% of total revenue
+15% Loyal customers generate a large portion of revenue
 
-78% repeat purchase rate
-
-🏆 Top Performing Products
-Product	Customer Rating
-Blouse	⭐ 5.0
-Dress	⭐ 5.0
-Shirt	⭐ 4.0
-
-These products were recommended for marketing and promotions.
-
-📈 Business Insights
-
-Subscription users and express-shipping customers generate the highest revenue
-
-Loyal customers should be prioritized for retention
-
-Discount strategies can be optimized for premium buyers
-
-Top-rated products should be highlighted in campaigns
+Blouse and Dress have the highest customer ratings
 
 🧠 Technologies Used
 
-Python
-
-Pandas
+Python (Pandas, NumPy)
 
 PostgreSQL
 
-Data Analysis
+Power BI
 
-Feature Engineering
+Data Cleaning & Feature Engineering
 
 Customer Segmentation
 
-🎯 Use Cases
+Business Analytics
 
-This project is useful for:
+🎯 Business Value
 
-E-commerce businesses
+This project helps businesses:
 
-Marketing analytics
+Identify high-value customers
 
-Customer retention strategy
+Optimize discount and subscription strategies
 
-Revenue optimization
+Improve retention through loyalty analysis
 
-🚀 Future Improvements
-
-Predictive modeling for churn and customer lifetime value
-
-Recommendation system for products
-
-Interactive dashboard using Power BI or Streamlit
+Increase revenue using shipping and product insights
